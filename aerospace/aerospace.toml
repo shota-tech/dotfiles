@@ -128,13 +128,11 @@ alt-slash = 'layout tiles accordion'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#focus
 alt-h = 'focus left'
-alt-j = 'focus down'
-alt-k = 'focus up'
+alt-j = 'focus-monitor down'
+alt-k = 'focus-monitor up'
 alt-l = 'focus right'
 
 alt-ctrl-h = 'workspace prev'
-alt-ctrl-j = 'focus-monitor down'
-alt-ctrl-k = 'focus-monitor up'
 alt-ctrl-l = 'workspace next'
 alt-ctrl-f = 'layout floating tiling'
 
