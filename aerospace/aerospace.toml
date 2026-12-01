@@ -219,10 +219,6 @@ if.app-id = "com.google.Chrome"
 run = "move-node-to-workspace A"
 
 [[on-window-detected]]
-if.app-id = "com.stablyai.orca"
-run = "move-node-to-workspace S"
-
-[[on-window-detected]]
 if.app-id = "com.openai.codex"
 run = "move-node-to-workspace S"
 
@@ -232,6 +228,10 @@ run = "move-node-to-workspace S"
 
 [[on-window-detected]]
 if.app-id = "com.microsoft.VSCode"
+run = "move-node-to-workspace D"
+
+[[on-window-detected]]
+if.app-id = "com.stablyai.orca"
 run = "move-node-to-workspace D"
 
 [[on-window-detected]]
