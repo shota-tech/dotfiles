@@ -235,12 +235,12 @@ if.app-id = "com.stablyai.orca"
 run = "move-node-to-workspace D"
 
 [[on-window-detected]]
-if.app-id = "com.mitchellh.ghostty"
-run = "move-node-to-workspace F"
-
-[[on-window-detected]]
 if.app-id = "org.jkiss.dbeaver.core.product"
 run = "move-node-to-workspace G"
+
+[[on-window-detected]]
+if.app-id = "com.mitchellh.ghostty"
+run = "move-node-to-workspace F"
 
 [[on-window-detected]]
 run = 'move-node-to-workspace Z'
