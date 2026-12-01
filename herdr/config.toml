@@ -1,0 +1,22 @@
+onboarding = false
+
+[theme]
+name = "catppuccin"
+
+[ui]
+prompt_new_tab_name = false
+agent_panel_sort = "priority"
+
+[keys]
+prefix = "ctrl+a"
+focus_pane_left = ["prefix+h", "ctrl+h"]
+focus_pane_down = ["prefix+j", "ctrl+j"]
+focus_pane_up = ["prefix+k", "ctrl+k"]
+focus_pane_right = ["prefix+l", "ctrl+l"]
+rename_tab = "prefix+comma"
+previous_agent = "ctrl+alt+up"
+next_agent = "ctrl+alt+down"
+
+[experimental]
+switch_ascii_input_source_in_prefix = true
+
